@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "app.growthradar/growth-radar",
+  "description": "Find what to fix on a site, check if changes worked, see how AI reads it. Free audit, no account.",
+  "title": "Growth Radar",
+  "version": "1.3.0",
+  "websiteUrl": "https://growthradar.app",
+  "icons": [
+    {
+      "src": "https://growthradar.app/logo-mark.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://growthradar.app/api/mcp"
+    },
+    {
+      "type": "streamable-http",
+      "url": "https://growthradar.app/api/mcp/free"
+    }
+  ]
+}
