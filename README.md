@@ -20,13 +20,7 @@ Try it without an account: ask your agent to audit a public site through the fre
 | `https://growthradar.app/api/mcp` | OAuth | Your sites, backlog and verdicts |
 | `https://growthradar.app/api/mcp/free` | none | Free audit of any public site |
 
-Both are streamable HTTP. The quickest setup for Claude Code, Cursor, Claude Desktop, Windsurf, Gemini CLI and Codex in one go:
-
-```sh
-curl -fsSL https://growthradar.app/install.sh | sh
-```
-
-Step-by-step instructions an agent can follow: https://growthradar.app/agent-setup.md
+Both are streamable HTTP. Setup steps for Cursor, Claude Desktop, Windsurf, Codex and other clients: https://growthradar.app/agent-setup.md
 
 ## Install as a plugin
 
