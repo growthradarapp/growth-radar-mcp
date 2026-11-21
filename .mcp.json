@@ -1,0 +1,6 @@
+{
+  "mcpServers": {
+    "growth-radar": { "type": "http", "url": "https://growthradar.app/api/mcp" },
+    "growth-radar-free": { "type": "http", "url": "https://growthradar.app/api/mcp/free" }
+  }
+}

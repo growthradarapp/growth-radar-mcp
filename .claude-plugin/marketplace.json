@@ -1,0 +1,14 @@
+{
+  "name": "growth-radar",
+  "owner": { "name": "Growth Radar", "email": "support@growthradar.app" },
+  "metadata": { "description": "Growth Radar plugin: SEO and AI-search visibility data and the fix loop, inside your agent." },
+  "plugins": [
+    {
+      "name": "growth-radar",
+      "source": "./",
+      "description": "Search Console and Bing data, a ranked fix list, AI-crawler access, and a 28-day verdict on every change you ship.",
+      "category": "productivity",
+      "homepage": "https://growthradar.app"
+    }
+  ]
+}

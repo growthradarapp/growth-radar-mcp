@@ -1,0 +1,10 @@
+{
+  "name": "growth-radar",
+  "version": "1.5.0",
+  "description": "Find what to fix on a site for Google and AI search, ship it, and get a verdict 28 days later on whether it worked. Free audit of any public site, no account.",
+  "author": { "name": "Growth Radar", "email": "support@growthradar.app", "url": "https://growthradar.app" },
+  "homepage": "https://growthradar.app",
+  "repository": "https://github.com/growthradarapp/growth-radar-mcp",
+  "license": "MIT",
+  "keywords": ["seo", "geo", "aeo", "search-console", "bing", "ai-visibility", "web-vitals", "mcp"]
+}

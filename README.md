@@ -20,13 +20,31 @@ Try it without an account: ask your agent to audit a public site through the fre
 | `https://growthradar.app/api/mcp` | OAuth | Your sites, backlog and verdicts |
 | `https://growthradar.app/api/mcp/free` | none | Free audit of any public site |
 
-Both are streamable HTTP. The quickest setup for Claude Code, Cursor, Claude Desktop, Windsurf, Gemini CLI and Codex:
+Both are streamable HTTP. The quickest setup for Claude Code, Cursor, Claude Desktop, Windsurf, Gemini CLI and Codex in one go:
 
 ```sh
 curl -fsSL https://growthradar.app/install.sh | sh
 ```
 
 Step-by-step instructions an agent can follow: https://growthradar.app/agent-setup.md
+
+## Install as a plugin
+
+**Claude Code**
+
+```
+/plugin install growth-radar --marketplace growthradarapp/growth-radar-mcp
+```
+
+**Gemini CLI**
+
+```sh
+gemini extensions install https://github.com/growthradarapp/growth-radar-mcp
+```
+
+Then sign in once: `/mcp auth growth-radar` in Gemini CLI, or `/mcp` in Claude Code. The free audit server works without signing in.
+
+**Claude.ai and ChatGPT:** add `https://growthradar.app/api/mcp` as a custom connector and sign in when prompted.
 
 ## Skill
 
