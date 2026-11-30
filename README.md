@@ -1,3 +1,5 @@
+<img src="assets/growth-radar.gif" width="96" height="96" alt="Growth Radar">
+
 # Growth Radar MCP server and agent skill
 
 Growth Radar ([growthradar.app](https://growthradar.app)) shows you what to fix on your site for Google and AI search, and tells you 28 days later whether each change worked.
