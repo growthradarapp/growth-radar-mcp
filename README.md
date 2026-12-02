@@ -44,7 +44,7 @@ Then sign in once: `/mcp auth growth-radar` in Gemini CLI, or `/mcp` in Claude C
 
 ## Skill
 
-`skills/growth-radar-fix/SKILL.md` teaches an agent the fix loop: check that each recommendation is real against your live site and raw data, ship the fix, confirm it is live, then close it so it can be graded. The same file is served at https://growthradar.app/skills/growth-radar-fix/SKILL.md.
+`skills/growth-radar-fix/SKILL.md` teaches an agent the fix loop: check that each recommendation is real against your live site and raw data, ship the fix, confirm it is live, then close it so it can be graded.
 
 ## Example prompts
 
