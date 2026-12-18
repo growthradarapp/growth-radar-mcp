@@ -29,7 +29,16 @@ Both are streamable HTTP. Setup steps for Cursor, Claude Desktop, Windsurf, Code
 **Claude Code**
 
 ```
-/plugin install growth-radar --marketplace growthradarapp/growth-radar-mcp
+/plugin marketplace add growthradarapp/growth-radar-mcp
+/plugin install growth-radar@growth-radar
+```
+
+**Codex**
+
+```sh
+codex plugin marketplace add growthradarapp/growth-radar-mcp
+codex plugin add growth-radar@growth-radar
+codex mcp login growth-radar
 ```
 
 **Gemini CLI**
@@ -38,7 +47,9 @@ Both are streamable HTTP. Setup steps for Cursor, Claude Desktop, Windsurf, Code
 gemini extensions install https://github.com/growthradarapp/growth-radar-mcp
 ```
 
-Then sign in once: `/mcp auth growth-radar` in Gemini CLI, or `/mcp` in Claude Code. The free audit server works without signing in.
+Then sign in once: `/mcp auth growth-radar` in Gemini CLI, `/mcp` in Claude Code, or the `codex mcp login` line above. The free audit server works without signing in.
+
+**Cursor:** [add to Cursor](https://cursor.com/install-mcp?name=growth-radar&config=eyJ1cmwiOiJodHRwczovL2dyb3d0aHJhZGFyLmFwcC9hcGkvbWNwIn0%3D), then sign in when Cursor opens the page.
 
 **Claude.ai and ChatGPT:** add `https://growthradar.app/api/mcp` as a custom connector and sign in when prompted.
 
